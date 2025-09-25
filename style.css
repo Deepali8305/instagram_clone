@@ -1,0 +1,69 @@
+/* Styling on top of Tailwind to mimic Instagram feel */
+
+/* Instagram script font like feel for logo */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.insta-logo {
+  font-family: 'Pacifico', cursive;
+}
+
+/* story gradient ring */
+.story-ring {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  padding: 3px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* story circle container */
+.story-item {
+  min-width: 72px;
+  width: 72px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* small avatar inside ring */
+.story-avatar {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+}
+
+/* post image fit */
+.post-image {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+/* liked class */
+.like-btn.liked {
+  color: #e0245e;
+  font-weight: 700;
+}
+
+/* mobile bottom nav */
+.nav-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+}
+
+/* round post cards */
+#postsContainer .post-card {
+  border-radius: 12px;
+}
+
+/* modal image */
+.modal-img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
